@@ -15,17 +15,6 @@ from webdriver_manager.chrome import ChromeDriverManager
 from config import BASE_URL, BILLING_DETAILS, TEST_DATA
 from locators import HomePageLocators as H, CartPageLocators as C, CheckoutLocators as CO
 
-
-#SCREENSHOT_DIR = Path(__file__).parent / "screenshots"
-#SCREENSHOT_DIR.mkdir(exist_ok=True)
-
-
-#def save_screenshot(driver, name: str) -> str:
-#   path = SCREENSHOT_DIR / f"{int(time.time())}_{name}.png"
-#    driver.save_screenshot(str(path))
-#    return str(path)
-
-
 @pytest.fixture
 def driver():
     options = ChromeOptions()
